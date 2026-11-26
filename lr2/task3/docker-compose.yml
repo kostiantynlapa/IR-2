@@ -1,0 +1,40 @@
+# ПР-2, Завдання 3. Розгортання InfluxDB 2.7 OSS для зберігання часових рядів
+# Система моніторингу електролічильників (meter001..meter003)
+# Студент: Лапа Костянтин, гр. ТВ-22
+#
+# Підняття:   docker compose up -d
+# Перевірка:  docker compose ps && curl -s localhost:8086/health
+# Зупинка:    docker compose down          (дані лишаються у volume)
+# Повне очищення: docker compose down -v
+
+services:
+  influxdb:
+    image: influxdb:2.7
+    container_name: influxdb
+    restart: unless-stopped
+    ports:
+      - "8086:8086"
+    environment:
+      # Автоматична ініціалізація при першому старті
+      DOCKER_INFLUXDB_INIT_MODE: setup
+      DOCKER_INFLUXDB_INIT_USERNAME: ${INFLUX_USERNAME:-admin}
+      DOCKER_INFLUXDB_INIT_PASSWORD: ${INFLUX_PASSWORD}
+      DOCKER_INFLUXDB_INIT_ORG: ${INFLUX_ORG:-kpi}
+      DOCKER_INFLUXDB_INIT_BUCKET: ${INFLUX_BUCKET:-energy}
+      # Термін зберігання основного bucket: 7 діб (сирі дані, 10 с)
+      DOCKER_INFLUXDB_INIT_RETENTION: ${INFLUX_RETENTION:-7d}
+      DOCKER_INFLUXDB_INIT_ADMIN_TOKEN: ${INFLUX_TOKEN}
+    volumes:
+      - influxdb-data:/var/lib/influxdb2      # дані (TSM-файли, WAL)
+      - influxdb-config:/etc/influxdb2        # конфігурація
+      - ./:/scripts:ro                        # Flux-запити доступні в контейнері
+    healthcheck:
+      test: ["CMD", "influx", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 15s
+
+volumes:
+  influxdb-data:
+  influxdb-config:

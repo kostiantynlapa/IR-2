@@ -1,0 +1,31 @@
+// ПР-2, Завдання 2. Схема телеметрії електролічильника для Protocol Buffers.
+// Система моніторингу показників електролічильників, пристрій meter001.
+// Студент: Лапа Костянтин, гр. ТВ-22
+//
+// Компіляція:
+//   protoc --python_out=. meter.proto
+// або (якщо protoc не встановлено окремо):
+//   python -m grpc_tools.protoc -I. --python_out=. meter.proto
+
+syntax = "proto3";
+
+package meter;
+
+// Одне вимірювання — відповідає JSON-повідомленню, яке ESP32 публікує
+// у топік iot/electricity/meter001 раз на 10 с.
+message MeterReading {
+  string device_id = 1;   // ідентифікатор лічильника, напр. "meter001"
+  uint64 ts        = 2;   // мітка часу, unix-мілісекунди
+  float  voltage   = 3;   // діюча напруга, В
+  float  current   = 4;   // діючий струм, А
+  float  power     = 5;   // активна потужність, Вт
+  float  energy    = 6;   // накопичена енергія, кВт·год
+  uint32 alerts    = 7;   // бітова маска алертів (V_LOW/V_HIGH/I_HIGH/P_HIGH)
+  sint32 rssi      = 8;   // рівень сигналу Wi-Fi, дБм (zigzag — значення від'ємні)
+}
+
+// Пакет вимірювань: дозволяє надсилати накопичені за інтервал відліки
+// одним повідомленням MQTT і різко зменшити частку накладних витрат.
+message MeterBatch {
+  repeated MeterReading readings = 1;
+}

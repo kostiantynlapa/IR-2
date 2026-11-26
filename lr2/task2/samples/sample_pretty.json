@@ -1,0 +1,10 @@
+{
+  "device_id": "meter001",
+  "ts": 1764100000000,
+  "voltage": 230.14,
+  "current": 12.37,
+  "power": 2846.8,
+  "energy": 1542.219,
+  "alerts": 0,
+  "rssi": -62
+}

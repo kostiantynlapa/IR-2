@@ -1,0 +1,2 @@
+ID			Name			Organization ID		Organization	Status	Every	Cron		ScriptID
+11b24131e8fc7000	downsample_meter_1h	f52d9e76d47b9640	kpi		active		0 * * * *	

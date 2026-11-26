@@ -1,0 +1,5 @@
+ID			Name			Retention	Shard group duration	Organization ID		Schema Type
+da74eaa506114099	_monitoring		168h0m0s	24h0m0s			f52d9e76d47b9640	implicit
+586db3740929057a	_tasks			72h0m0s		24h0m0s			f52d9e76d47b9640	implicit
+752ed8ac2e03af9d	energy			168h0m0s	24h0m0s			f52d9e76d47b9640	implicit
+21b339c2cb8494d1	energy_downsampled	2160h0m0s	24h0m0s			f52d9e76d47b9640	implicit

@@ -1,0 +1,2 @@
+NAME       IMAGE          COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+influxdb   influxdb:2.7   "/entrypoint.sh infl…"   influxdb   19 seconds ago   Up 17 seconds (healthy)   0.0.0.0:8086->8086/tcp, [::]:8086->8086/tcp
