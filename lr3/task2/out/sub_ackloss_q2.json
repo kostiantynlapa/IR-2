@@ -1,0 +1,197 @@
+{
+ "summary": {
+  "qos_subscribe": 2,
+  "received": 20,
+  "unique": 20,
+  "duplicates": 0,
+  "dup_flag_set": 0,
+  "qos_delivered": [
+   2
+  ],
+  "missing_seq": [],
+  "unique_seq": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ]
+ },
+ "messages": [
+  {
+   "t": 1795732794.684292,
+   "seq": 1,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 139
+  },
+  {
+   "t": 1795732796.1851122,
+   "seq": 2,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 139
+  },
+  {
+   "t": 1795732797.6855679,
+   "seq": 3,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 138
+  },
+  {
+   "t": 1795732799.1873288,
+   "seq": 4,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 139
+  },
+  {
+   "t": 1795732823.2014616,
+   "seq": 5,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 139
+  },
+  {
+   "t": 1795732823.2016037,
+   "seq": 6,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 139
+  },
+  {
+   "t": 1795732823.2019901,
+   "seq": 7,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 139
+  },
+  {
+   "t": 1795732823.20207,
+   "seq": 8,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 138
+  },
+  {
+   "t": 1795732823.2023916,
+   "seq": 9,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 139
+  },
+  {
+   "t": 1795732823.2024417,
+   "seq": 10,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 140
+  },
+  {
+   "t": 1795732823.2026854,
+   "seq": 11,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 140
+  },
+  {
+   "t": 1795732823.2027392,
+   "seq": 12,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 140
+  },
+  {
+   "t": 1795732823.202787,
+   "seq": 13,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 139
+  },
+  {
+   "t": 1795732823.202833,
+   "seq": 14,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 140
+  },
+  {
+   "t": 1795732823.2030375,
+   "seq": 15,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 140
+  },
+  {
+   "t": 1795732823.2030885,
+   "seq": 16,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 140
+  },
+  {
+   "t": 1795732823.203132,
+   "seq": 17,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 140
+  },
+  {
+   "t": 1795732823.203174,
+   "seq": 18,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 139
+  },
+  {
+   "t": 1795732823.2032313,
+   "seq": 19,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 140
+  },
+  {
+   "t": 1795732823.2033012,
+   "seq": 20,
+   "qos": 2,
+   "dup": false,
+   "retain": false,
+   "bytes": 140
+  }
+ ]
+}

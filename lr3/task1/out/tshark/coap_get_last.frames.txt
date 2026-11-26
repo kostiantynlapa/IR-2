@@ -1,0 +1,17 @@
+frame.number	frame.time_relative	ip.src	ip.dst	frame.len	tcp.flags.str	tcp.len	udp.length	_ws.col.info
+1	0.000000000	172.20.0.5	172.20.0.4	73			39	CON, MID:40998, GET, TKN:01 53, /iot/electricity/meter001
+2	0.000738000	172.20.0.4	172.20.0.5	1076			1042	ACK, MID:40998, 2.05 Content, TKN:01 53, Block #0, /iot/electricity/meter001
+3	0.001413000	172.20.0.5	172.20.0.4	75			41	CON, MID:40999, GET, TKN:01 54, Block #1, /iot/electricity/meter001
+4	0.002272000	172.20.0.4	172.20.0.5	1076			1042	ACK, MID:40999, 2.05 Content, TKN:01 54, Block #1, /iot/electricity/meter001
+5	0.002830000	172.20.0.5	172.20.0.4	75			41	CON, MID:41000, GET, TKN:01 55, Block #2, /iot/electricity/meter001
+6	0.003607000	172.20.0.4	172.20.0.5	1076			1042	ACK, MID:41000, 2.05 Content, TKN:01 55, Block #2, /iot/electricity/meter001
+7	0.004254000	172.20.0.5	172.20.0.4	75			41	CON, MID:41001, GET, TKN:01 56, Block #3, /iot/electricity/meter001
+8	0.005124000	172.20.0.4	172.20.0.5	1076			1042	ACK, MID:41001, 2.05 Content, TKN:01 56, Block #3, /iot/electricity/meter001
+9	0.005926000	172.20.0.5	172.20.0.4	75			41	CON, MID:41002, GET, TKN:01 57, Block #4, /iot/electricity/meter001
+10	0.006842000	172.20.0.4	172.20.0.5	1076			1042	ACK, MID:41002, 2.05 Content, TKN:01 57, Block #4, /iot/electricity/meter001
+11	0.007490000	172.20.0.5	172.20.0.4	75			41	CON, MID:41003, GET, TKN:01 58, Block #5, /iot/electricity/meter001
+12	0.008402000	172.20.0.4	172.20.0.5	1076			1042	ACK, MID:41003, 2.05 Content, TKN:01 58, Block #5, /iot/electricity/meter001
+13	0.009231000	172.20.0.5	172.20.0.4	75			41	CON, MID:41004, GET, TKN:01 59, Block #6, /iot/electricity/meter001
+14	0.010755000	172.20.0.4	172.20.0.5	1076			1042	ACK, MID:41004, 2.05 Content, TKN:01 59, Block #6, /iot/electricity/meter001
+15	0.011680000	172.20.0.5	172.20.0.4	75			41	CON, MID:41005, GET, TKN:01 5a, Block #7, /iot/electricity/meter001
+16	0.012754000	172.20.0.4	172.20.0.5	1076			1042	ACK, MID:41005, 2.05 Content, TKN:01 5a, End of Block #7, /iot/electricity/meter001

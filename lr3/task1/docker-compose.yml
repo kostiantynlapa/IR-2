@@ -1,0 +1,44 @@
+# ПР-3, Завдання 1. Стенд для порівняння TCP (HTTP) і UDP (CoAP).
+# Усі три вузли в одній мережі lr3net; захоплення трафіку йде tcpdump
+# усередині контейнера client, бо tshark на хості (Windows) не встановлений.
+name: lr3-task1
+
+services:
+  # HTTP-сервер із методички: приймає POST, але повертає тіло запиту назад.
+  httpbin:
+    image: mccutchen/go-httpbin:v2.15.0
+    container_name: lr3-httpbin
+    networks: [lr3net]
+
+  # Власний мінімальний HTTP-сервер: відповідає 204 без тіла.
+  httpsrv:
+    image: lr3-tools:1
+    container_name: lr3-httpsrv
+    command: python /work/http_server.py 0.0.0.0 80
+    volumes:
+      - ./:/work:ro
+    networks: [lr3net]
+
+  # Сервер CoAP на aiocoap, 5683/udp.
+  coapsrv:
+    image: lr3-tools:1
+    container_name: lr3-coapsrv
+    command: python /work/coap_server.py
+    volumes:
+      - ./:/work:ro
+    networks: [lr3net]
+
+  # Клієнт і точка захоплення: curl, aiocoap-client, tcpdump, tshark.
+  client:
+    image: lr3-tools:1
+    container_name: lr3-client
+    command: sleep infinity
+    cap_add: [NET_ADMIN, NET_RAW]
+    volumes:
+      - ./:/work:ro
+      - ./out:/out
+    networks: [lr3net]
+
+networks:
+  lr3net:
+    driver: bridge

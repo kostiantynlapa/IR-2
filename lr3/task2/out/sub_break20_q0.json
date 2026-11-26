@@ -1,0 +1,62 @@
+{
+ "summary": {
+  "qos_subscribe": 0,
+  "received": 5,
+  "unique": 5,
+  "duplicates": 0,
+  "dup_flag_set": 0,
+  "qos_delivered": [
+   0
+  ],
+  "missing_seq": [],
+  "unique_seq": [
+   1,
+   2,
+   3,
+   4,
+   20
+  ]
+ },
+ "messages": [
+  {
+   "t": 1795732288.986451,
+   "seq": 1,
+   "qos": 0,
+   "dup": false,
+   "retain": false,
+   "bytes": 139
+  },
+  {
+   "t": 1795732290.4875524,
+   "seq": 2,
+   "qos": 0,
+   "dup": false,
+   "retain": false,
+   "bytes": 139
+  },
+  {
+   "t": 1795732291.987847,
+   "seq": 3,
+   "qos": 0,
+   "dup": false,
+   "retain": false,
+   "bytes": 138
+  },
+  {
+   "t": 1795732293.4885507,
+   "seq": 4,
+   "qos": 0,
+   "dup": false,
+   "retain": false,
+   "bytes": 139
+  },
+  {
+   "t": 1795732317.494219,
+   "seq": 20,
+   "qos": 0,
+   "dup": false,
+   "retain": false,
+   "bytes": 140
+  }
+ ]
+}

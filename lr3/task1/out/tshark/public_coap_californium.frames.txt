@@ -1,0 +1,21 @@
+frame.number	frame.time_relative	ip.src	ip.dst	frame.len	tcp.flags.str	tcp.len	udp.length	_ws.col.info
+1	0.000000000	172.20.0.5	20.47.97.44	80			46	CON, MID:50498, GET, TKN:5a c1, coap://californium.eclipseprojects.io
+2	0.033429000	20.47.97.44	172.20.0.5	119			85	ACK, MID:50498, 2.05 Content, TKN:5a c1, Block #0, coap://californium.eclipseprojects.io
+3	0.034460000	172.20.0.5	20.47.97.44	83			49	CON, MID:50499, GET, TKN:5a c2, Block #1, coap://californium.eclipseprojects.io
+4	0.067343000	20.47.97.44	172.20.0.5	116			82	ACK, MID:50499, 2.05 Content, TKN:5a c2, Block #1, coap://californium.eclipseprojects.io
+5	0.068151000	172.20.0.5	20.47.97.44	83			49	CON, MID:50500, GET, TKN:5a c3, Block #2, coap://californium.eclipseprojects.io
+6	0.100063000	20.47.97.44	172.20.0.5	116			82	ACK, MID:50500, 2.05 Content, TKN:5a c3, Block #2, coap://californium.eclipseprojects.io
+7	0.101218000	172.20.0.5	20.47.97.44	83			49	CON, MID:50501, GET, TKN:5a c4, Block #3, coap://californium.eclipseprojects.io
+8	0.133877000	20.47.97.44	172.20.0.5	116			82	ACK, MID:50501, 2.05 Content, TKN:5a c4, Block #3, coap://californium.eclipseprojects.io
+9	0.134561000	172.20.0.5	20.47.97.44	83			49	CON, MID:50502, GET, TKN:5a c5, Block #4, coap://californium.eclipseprojects.io
+10	0.166936000	20.47.97.44	172.20.0.5	116			82	ACK, MID:50502, 2.05 Content, TKN:5a c5, Block #4, coap://californium.eclipseprojects.io
+11	0.167890000	172.20.0.5	20.47.97.44	83			49	CON, MID:50503, GET, TKN:5a c6, Block #5, coap://californium.eclipseprojects.io
+12	0.200807000	20.47.97.44	172.20.0.5	116			82	ACK, MID:50503, 2.05 Content, TKN:5a c6, Block #5, coap://californium.eclipseprojects.io
+13	0.201430000	172.20.0.5	20.47.97.44	83			49	CON, MID:50504, GET, TKN:5a c7, Block #6, coap://californium.eclipseprojects.io
+14	0.233527000	20.47.97.44	172.20.0.5	116			82	ACK, MID:50504, 2.05 Content, TKN:5a c7, Block #6, coap://californium.eclipseprojects.io
+15	0.234275000	172.20.0.5	20.47.97.44	83			49	CON, MID:50505, GET, TKN:5a c8, Block #7, coap://californium.eclipseprojects.io
+16	0.266692000	20.47.97.44	172.20.0.5	116			82	ACK, MID:50505, 2.05 Content, TKN:5a c8, Block #7, coap://californium.eclipseprojects.io
+17	0.267533000	172.20.0.5	20.47.97.44	83			49	CON, MID:50506, GET, TKN:5a c9, Block #8, coap://californium.eclipseprojects.io
+18	0.300383000	20.47.97.44	172.20.0.5	116			82	ACK, MID:50506, 2.05 Content, TKN:5a c9, Block #8, coap://californium.eclipseprojects.io
+19	0.301122000	172.20.0.5	20.47.97.44	83			49	CON, MID:50507, GET, TKN:5a ca, Block #9, coap://californium.eclipseprojects.io
+20	0.334167000	20.47.97.44	172.20.0.5	96			62	ACK, MID:50507, 2.05 Content (text/plain), TKN:5a ca, End of Block #9, coap://californium.eclipseprojects.io

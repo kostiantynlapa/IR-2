@@ -1,0 +1,2 @@
+$ tc qdisc show dev eth0   # контейнер lr3-pub, сценарій loss30
+qdisc netem 8002: root refcnt 13 limit 1000 loss 30% seed 325317092144843500

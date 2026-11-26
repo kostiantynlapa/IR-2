@@ -1,0 +1,2 @@
+$ tc qdisc show dev eth0   # контейнер lr3-pub, сценарій break20
+qdisc noqueue 0: root refcnt 2

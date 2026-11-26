@@ -1,0 +1,252 @@
+{
+  "subscriptions": [
+    {
+      "group": "direct",
+      "name": "s.direct.meter001",
+      "pattern": "meter001"
+    },
+    {
+      "group": "direct",
+      "name": "s.direct.meter002",
+      "pattern": "meter002"
+    },
+    {
+      "group": "direct",
+      "name": "s.direct.meter003",
+      "pattern": "meter003"
+    },
+    {
+      "group": "topic",
+      "name": "s.topic.l1",
+      "pattern": "meter/+/L1/+"
+    },
+    {
+      "group": "topic",
+      "name": "s.topic.all",
+      "pattern": "meter/#"
+    },
+    {
+      "group": "topic",
+      "name": "s.topic.alerts",
+      "pattern": "meter/+/+/alert"
+    },
+    {
+      "group": "fanout",
+      "name": "s.fanout.influx",
+      "pattern": "#"
+    },
+    {
+      "group": "fanout",
+      "name": "s.fanout.archive",
+      "pattern": "#"
+    },
+    {
+      "group": "fanout",
+      "name": "s.fanout.billing",
+      "pattern": "#"
+    }
+  ],
+  "publishes": [
+    {
+      "seq": 1,
+      "group": "direct",
+      "topic": "meter001",
+      "note": "адресно на лічильник meter001",
+      "payload_bytes": 152,
+      "subs": [
+        "s.direct.meter001",
+        "s.fanout.influx",
+        "s.fanout.archive",
+        "s.fanout.billing"
+      ],
+      "n_subs": 4
+    },
+    {
+      "seq": 2,
+      "group": "direct",
+      "topic": "meter002",
+      "note": "адресно на лічильник meter002",
+      "payload_bytes": 152,
+      "subs": [
+        "s.direct.meter002",
+        "s.fanout.influx",
+        "s.fanout.archive",
+        "s.fanout.billing"
+      ],
+      "n_subs": 4
+    },
+    {
+      "seq": 3,
+      "group": "direct",
+      "topic": "meter003",
+      "note": "адресно на лічильник meter003",
+      "payload_bytes": 152,
+      "subs": [
+        "s.direct.meter003",
+        "s.fanout.influx",
+        "s.fanout.archive",
+        "s.fanout.billing"
+      ],
+      "n_subs": 4
+    },
+    {
+      "seq": 4,
+      "group": "direct",
+      "topic": "meter004",
+      "note": "лічильника немає в підписках",
+      "payload_bytes": 152,
+      "subs": [
+        "s.fanout.influx",
+        "s.fanout.archive",
+        "s.fanout.billing"
+      ],
+      "n_subs": 3
+    },
+    {
+      "seq": 5,
+      "group": "topic",
+      "topic": "meter/meter001/L1/voltage",
+      "note": "напруга фази L1",
+      "payload_bytes": 152,
+      "subs": [
+        "s.topic.l1",
+        "s.topic.all",
+        "s.fanout.influx",
+        "s.fanout.archive",
+        "s.fanout.billing"
+      ],
+      "n_subs": 5
+    },
+    {
+      "seq": 6,
+      "group": "topic",
+      "topic": "meter/meter001/L2/voltage",
+      "note": "напруга фази L2",
+      "payload_bytes": 152,
+      "subs": [
+        "s.topic.all",
+        "s.fanout.influx",
+        "s.fanout.archive",
+        "s.fanout.billing"
+      ],
+      "n_subs": 4
+    },
+    {
+      "seq": 7,
+      "group": "topic",
+      "topic": "meter/meter001/L1/alert",
+      "note": "алерт по фазі L1",
+      "payload_bytes": 152,
+      "subs": [
+        "s.topic.l1",
+        "s.topic.all",
+        "s.topic.alerts",
+        "s.fanout.influx",
+        "s.fanout.archive",
+        "s.fanout.billing"
+      ],
+      "n_subs": 6
+    },
+    {
+      "seq": 8,
+      "group": "topic",
+      "topic": "meter/meter002/L3/alert",
+      "note": "алерт по фазі L3",
+      "payload_bytes": 152,
+      "subs": [
+        "s.topic.all",
+        "s.topic.alerts",
+        "s.fanout.influx",
+        "s.fanout.archive",
+        "s.fanout.billing"
+      ],
+      "n_subs": 5
+    },
+    {
+      "seq": 9,
+      "group": "topic",
+      "topic": "meter/meter003/L1/current",
+      "note": "струм фази L1",
+      "payload_bytes": 152,
+      "subs": [
+        "s.topic.l1",
+        "s.topic.all",
+        "s.fanout.influx",
+        "s.fanout.archive",
+        "s.fanout.billing"
+      ],
+      "n_subs": 5
+    },
+    {
+      "seq": 10,
+      "group": "topic",
+      "topic": "meter/meter001",
+      "note": "короткий топік, лише два рівні",
+      "payload_bytes": 153,
+      "subs": [
+        "s.topic.all",
+        "s.fanout.influx",
+        "s.fanout.archive",
+        "s.fanout.billing"
+      ],
+      "n_subs": 4
+    },
+    {
+      "seq": 11,
+      "group": "fanout",
+      "topic": "meter001",
+      "note": "fanout: усі підписники на #",
+      "payload_bytes": 153,
+      "subs": [
+        "s.direct.meter001",
+        "s.fanout.influx",
+        "s.fanout.archive",
+        "s.fanout.billing"
+      ],
+      "n_subs": 4
+    },
+    {
+      "seq": 12,
+      "group": "fanout",
+      "topic": "будь/що",
+      "note": "fanout: усі підписники на #",
+      "payload_bytes": 153,
+      "subs": [
+        "s.fanout.influx",
+        "s.fanout.archive",
+        "s.fanout.billing"
+      ],
+      "n_subs": 3
+    }
+  ],
+  "totals": {
+    "s.direct.meter001": 2,
+    "s.direct.meter002": 1,
+    "s.direct.meter003": 1,
+    "s.topic.l1": 3,
+    "s.topic.all": 6,
+    "s.topic.alerts": 2,
+    "s.fanout.influx": 16,
+    "s.fanout.archive": 16,
+    "s.fanout.billing": 16
+  },
+  "prod_topic": {
+    "topic": "iot/electricity/meter001",
+    "pattern": "iot/electricity/+",
+    "received": 1,
+    "payload_bytes": 154
+  },
+  "retained": {
+    "topic": "iot/electricity/meter001/retained",
+    "published_bytes": 154,
+    "late_subscriber_received": 1,
+    "with_retain_flag": 1,
+    "works": true
+  },
+  "lwt": {
+    "topic": "iot/electricity/meter001/status",
+    "will_bytes": 43,
+    "received": 1,
+    "works": true
+  }
+}

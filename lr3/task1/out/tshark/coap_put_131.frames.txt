@@ -1,0 +1,3 @@
+frame.number	frame.time_relative	ip.src	ip.dst	frame.len	tcp.flags.str	tcp.len	udp.length	_ws.col.info
+1	0.000000000	172.20.0.5	172.20.0.4	207			173	CON, MID:61031, PUT, JSON (application/json), TKN:b9 ff, /iot/electricity/meter001
+2	0.000966000	172.20.0.4	172.20.0.5	48			14	ACK, MID:61031, 2.04 Changed, TKN:b9 ff, /iot/electricity/meter001

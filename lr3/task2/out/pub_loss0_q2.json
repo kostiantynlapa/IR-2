@@ -1,0 +1,211 @@
+{
+ "summary": {
+  "qos": 2,
+  "count": 20,
+  "payload_bytes": 139,
+  "acked": 20,
+  "not_acked": 0,
+  "ack_ms_avg": 1.392,
+  "ack_ms_min": 0.959,
+  "ack_ms_max": 1.775,
+  "ack_ms_p50": 1.452,
+  "wall_s": 6.728,
+  "reconnects": 0,
+  "disconnects": 1
+ },
+ "messages": [
+  {
+   "seq": 1,
+   "mid": 1,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795731631.8209715,
+   "rc": 0,
+   "ack_ms": 1.573
+  },
+  {
+   "seq": 2,
+   "mid": 2,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795731632.1214197,
+   "rc": 0,
+   "ack_ms": 1.191
+  },
+  {
+   "seq": 3,
+   "mid": 3,
+   "qos": 2,
+   "payload_bytes": 138,
+   "t_publish_wall": 1795731632.4218514,
+   "rc": 0,
+   "ack_ms": 1.076
+  },
+  {
+   "seq": 4,
+   "mid": 4,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795731632.7222698,
+   "rc": 0,
+   "ack_ms": 1.04
+  },
+  {
+   "seq": 5,
+   "mid": 5,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795731633.0228846,
+   "rc": 0,
+   "ack_ms": 1.535
+  },
+  {
+   "seq": 6,
+   "mid": 6,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795731633.323591,
+   "rc": 0,
+   "ack_ms": 1.582
+  },
+  {
+   "seq": 7,
+   "mid": 7,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795731633.624258,
+   "rc": 0,
+   "ack_ms": 1.494
+  },
+  {
+   "seq": 8,
+   "mid": 8,
+   "qos": 2,
+   "payload_bytes": 138,
+   "t_publish_wall": 1795731633.9248765,
+   "rc": 0,
+   "ack_ms": 1.093
+  },
+  {
+   "seq": 9,
+   "mid": 9,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795731634.2255788,
+   "rc": 0,
+   "ack_ms": 1.452
+  },
+  {
+   "seq": 10,
+   "mid": 10,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795731634.526289,
+   "rc": 0,
+   "ack_ms": 1.497
+  },
+  {
+   "seq": 11,
+   "mid": 11,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795731634.82686,
+   "rc": 0,
+   "ack_ms": 1.267
+  },
+  {
+   "seq": 12,
+   "mid": 12,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795731635.1274614,
+   "rc": 0,
+   "ack_ms": 1.591
+  },
+  {
+   "seq": 13,
+   "mid": 13,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795731635.4288647,
+   "rc": 0,
+   "ack_ms": 1.68
+  },
+  {
+   "seq": 14,
+   "mid": 14,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795731635.7292745,
+   "rc": 0,
+   "ack_ms": 1.286
+  },
+  {
+   "seq": 15,
+   "mid": 15,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795731636.0299532,
+   "rc": 0,
+   "ack_ms": 1.339
+  },
+  {
+   "seq": 16,
+   "mid": 16,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795731636.330352,
+   "rc": 0,
+   "ack_ms": 1.35
+  },
+  {
+   "seq": 17,
+   "mid": 17,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795731636.6311936,
+   "rc": 0,
+   "ack_ms": 1.752
+  },
+  {
+   "seq": 18,
+   "mid": 18,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795731636.9315672,
+   "rc": 0,
+   "ack_ms": 0.959
+  },
+  {
+   "seq": 19,
+   "mid": 19,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795731637.232089,
+   "rc": 0,
+   "ack_ms": 1.312
+  },
+  {
+   "seq": 20,
+   "mid": 20,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795731637.5326478,
+   "rc": 0,
+   "ack_ms": 1.775
+  }
+ ],
+ "events": [
+  {
+   "t": 1795731631.8204918,
+   "event": "connect",
+   "rc": "Success",
+   "session_present": false
+  },
+  {
+   "t": 1795731638.536441,
+   "event": "disconnect",
+   "rc": "Normal disconnection"
+  }
+ ]
+}

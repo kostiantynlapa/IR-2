@@ -1,0 +1,29 @@
+ кадр    час, с напрямок    кадр, Б  MQTT, Б  пакети MQTT
+------------------------------------------------------------------------------
+    4     0.000 пристрій         95       27  CONNECT
+    6     0.000 брокер           70        2  CONNACK
+    8     0.002 пристрій        236      167  PUBLISH id=1
+    9     0.002 брокер           70        2  PUBACK id=1
+   11     1.502 пристрій        236      167  PUBLISH id=2
+   12     1.503 брокер           70        2  PUBACK id=2
+   14     3.003 пристрій        235      166  PUBLISH id=3
+   15     3.003 брокер           70        2  PUBACK id=3
+   17     4.503 пристрій        236      167  PUBLISH id=4
+   18     4.504 брокер           70        2  PUBACK id=4
+   20     5.506 пристрій         68        0  PINGREQ
+   26    10.506 пристрій        745      667  PUBLISH id=5; PUBLISH id=6; PUBLISH id=7; PUBLISH id=8
+   42    27.517 пристрій         95       27  CONNECT
+   44    27.517 брокер           70        2  CONNACK
+   46    27.517 пристрій        236      167  PUBLISH id=5
+   47    27.518 брокер           70        2  PUBACK id=5
+   48    27.518 пристрій        745      667  PUBLISH id=6; PUBLISH id=7; PUBLISH id=8; PUBLISH id=9
+   49    27.518 брокер           70        2  PUBACK id=6
+   50    27.518 пристрій        579      504  PUBLISH id=10; PUBLISH id=11; PUBLISH id=12
+   51    27.518 брокер           70        2  PUBACK id=7
+   52    27.518 пристрій       1261     1174  PUBLISH id=13; PUBLISH id=14; PUBLISH id=15; PUBLISH id=16; PUBLISH id=17; PUBLISH id=18; PUBLISH id=19
+   53    27.519 брокер           70        2  PUBACK id=8
+   55    27.559 брокер          110       22  PUBACK id=9; PUBACK id=10; PUBACK id=11; PUBACK id=12; PUBACK id=13; PUBACK id=14; PUBACK id=15; PUBACK id=16; PUBACK id=17; PUBACK id=18; PUBACK id=19
+   57    28.508 пристрій        237      168  PUBLISH id=20
+   58    28.508 брокер           70        2  PUBACK id=20
+   64    30.512 пристрій         68        0  DISCONNECT
+   69    32.267 брокер           84        8  PINGRESP id=5; PUBACK id=6; PUBACK id=7; PUBACK id=8; PUBACK

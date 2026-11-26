@@ -1,0 +1,211 @@
+{
+ "summary": {
+  "qos": 2,
+  "count": 20,
+  "payload_bytes": 139,
+  "acked": 20,
+  "not_acked": 0,
+  "ack_ms_avg": 2467.49,
+  "ack_ms_min": 1.205,
+  "ack_ms_max": 6748.754,
+  "ack_ms_p50": 2284.598,
+  "wall_s": 10.801,
+  "reconnects": 0,
+  "disconnects": 1
+ },
+ "messages": [
+  {
+   "seq": 1,
+   "mid": 1,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795732227.081335,
+   "rc": 0,
+   "ack_ms": 1.205
+  },
+  {
+   "seq": 2,
+   "mid": 2,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795732227.5817845,
+   "rc": 0,
+   "ack_ms": 1.408
+  },
+  {
+   "seq": 3,
+   "mid": 3,
+   "qos": 2,
+   "payload_bytes": 138,
+   "t_publish_wall": 1795732228.0823662,
+   "rc": 0,
+   "ack_ms": 1.59
+  },
+  {
+   "seq": 4,
+   "mid": 4,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795732228.5828,
+   "rc": 0,
+   "ack_ms": 1.542
+  },
+  {
+   "seq": 5,
+   "mid": 5,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795732229.08349,
+   "rc": 0,
+   "ack_ms": 1.441
+  },
+  {
+   "seq": 6,
+   "mid": 6,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795732229.5839958,
+   "rc": 0,
+   "ack_ms": 1.303
+  },
+  {
+   "seq": 7,
+   "mid": 7,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795732230.0844753,
+   "rc": 0,
+   "ack_ms": 6748.754
+  },
+  {
+   "seq": 8,
+   "mid": 8,
+   "qos": 2,
+   "payload_bytes": 138,
+   "t_publish_wall": 1795732230.585121,
+   "rc": 0,
+   "ack_ms": 6248.294
+  },
+  {
+   "seq": 9,
+   "mid": 9,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795732231.085698,
+   "rc": 0,
+   "ack_ms": 5748.111
+  },
+  {
+   "seq": 10,
+   "mid": 10,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795732231.5864997,
+   "rc": 0,
+   "ack_ms": 5247.478
+  },
+  {
+   "seq": 11,
+   "mid": 11,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795732232.0868611,
+   "rc": 0,
+   "ack_ms": 4788.101
+  },
+  {
+   "seq": 12,
+   "mid": 12,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795732232.5876012,
+   "rc": 0,
+   "ack_ms": 4287.504
+  },
+  {
+   "seq": 13,
+   "mid": 13,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795732233.0883954,
+   "rc": 0,
+   "ack_ms": 3786.754
+  },
+  {
+   "seq": 14,
+   "mid": 14,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795732233.5892162,
+   "rc": 0,
+   "ack_ms": 3286.045
+  },
+  {
+   "seq": 15,
+   "mid": 15,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795732234.0896306,
+   "rc": 0,
+   "ack_ms": 2785.567
+  },
+  {
+   "seq": 16,
+   "mid": 16,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795732234.590776,
+   "rc": 0,
+   "ack_ms": 2284.598
+  },
+  {
+   "seq": 17,
+   "mid": 17,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795732235.0915594,
+   "rc": 0,
+   "ack_ms": 1783.796
+  },
+  {
+   "seq": 18,
+   "mid": 18,
+   "qos": 2,
+   "payload_bytes": 139,
+   "t_publish_wall": 1795732235.5925543,
+   "rc": 0,
+   "ack_ms": 1282.916
+  },
+  {
+   "seq": 19,
+   "mid": 19,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795732236.0935438,
+   "rc": 0,
+   "ack_ms": 781.903
+  },
+  {
+   "seq": 20,
+   "mid": 20,
+   "qos": 2,
+   "payload_bytes": 140,
+   "t_publish_wall": 1795732236.594031,
+   "rc": 0,
+   "ack_ms": 281.493
+  }
+ ],
+ "events": [
+  {
+   "t": 1795732227.0810232,
+   "event": "connect",
+   "rc": "Success",
+   "session_present": true
+  },
+  {
+   "t": 1795732237.8775716,
+   "event": "disconnect",
+   "rc": "Normal disconnection"
+  }
+ ]
+}

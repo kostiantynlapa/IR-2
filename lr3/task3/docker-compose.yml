@@ -1,0 +1,22 @@
+# ПР-3, Завдання 3. RabbitMQ з модулем керування для порівняння
+# моделі exchange/binding (AMQP) з моделлю шаблонів теми (MQTT).
+# Логін і пароль беруться з .env, у git цей файл не потрапляє.
+name: lr3-task3
+
+services:
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: lr3-rabbit
+    hostname: lr3-rabbit
+    environment:
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD}
+      RABBITMQ_DEFAULT_VHOST: ${RABBITMQ_VHOST:-/}
+    ports:
+      - "5672:5672"      # AMQP 0-9-1
+      - "15672:15672"    # Management UI і HTTP API
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 12

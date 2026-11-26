@@ -1,0 +1,2 @@
+$ tc qdisc show dev eth0   # контейнер lr3-pub, обрив каналу
+qdisc netem 800b: root refcnt 13 limit 1000 loss 100% seed 458071531593506101

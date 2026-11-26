@@ -1,0 +1,17 @@
+frame.number	frame.time_relative	ip.src	ip.dst	frame.len	tcp.flags.str	tcp.len	udp.length	_ws.col.info
+1	0.000000000	172.20.0.5	172.20.0.4	1107			1073	CON, MID:44178, PUT, TKN:d5 80, Block #0, /iot/electricity/meter001
+2	0.000764000	172.20.0.4	172.20.0.5	51			17	ACK, MID:44178, 2.31 Continue, TKN:d5 80, Block #0, /iot/electricity/meter001
+3	0.001342000	172.20.0.5	172.20.0.4	1103			1069	CON, MID:44179, PUT, TKN:d5 81, Block #1, /iot/electricity/meter001
+4	0.002281000	172.20.0.4	172.20.0.5	51			17	ACK, MID:44179, 2.31 Continue, TKN:d5 81, Block #1, /iot/electricity/meter001
+5	0.002738000	172.20.0.5	172.20.0.4	1103			1069	CON, MID:44180, PUT, TKN:d5 82, Block #2, /iot/electricity/meter001
+6	0.003291000	172.20.0.4	172.20.0.5	51			17	ACK, MID:44180, 2.31 Continue, TKN:d5 82, Block #2, /iot/electricity/meter001
+7	0.003633000	172.20.0.5	172.20.0.4	1103			1069	CON, MID:44181, PUT, TKN:d5 83, Block #3, /iot/electricity/meter001
+8	0.004175000	172.20.0.4	172.20.0.5	51			17	ACK, MID:44181, 2.31 Continue, TKN:d5 83, Block #3, /iot/electricity/meter001
+9	0.004492000	172.20.0.5	172.20.0.4	1103			1069	CON, MID:44182, PUT, TKN:d5 84, Block #4, /iot/electricity/meter001
+10	0.005065000	172.20.0.4	172.20.0.5	51			17	ACK, MID:44182, 2.31 Continue, TKN:d5 84, Block #4, /iot/electricity/meter001
+11	0.005839000	172.20.0.5	172.20.0.4	1103			1069	CON, MID:44183, PUT, TKN:d5 85, Block #5, /iot/electricity/meter001
+12	0.006834000	172.20.0.4	172.20.0.5	51			17	ACK, MID:44183, 2.31 Continue, TKN:d5 85, Block #5, /iot/electricity/meter001
+13	0.007367000	172.20.0.5	172.20.0.4	1103			1069	CON, MID:44184, PUT, TKN:d5 86, Block #6, /iot/electricity/meter001
+14	0.008198000	172.20.0.4	172.20.0.5	51			17	ACK, MID:44184, 2.31 Continue, TKN:d5 86, Block #6, /iot/electricity/meter001
+15	0.008724000	172.20.0.5	172.20.0.4	1103			1069	CON, MID:44185, PUT, JSON (application/json), TKN:d5 87, End of Block #7, /iot/electricity/meter001
+16	0.009444000	172.20.0.4	172.20.0.5	51			17	ACK, MID:44185, 2.04 Changed, TKN:d5 87, Block #7, /iot/electricity/meter001

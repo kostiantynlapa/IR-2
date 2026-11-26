@@ -1,0 +1,52 @@
+ кадр    час, с напрямок    кадр, Б  MQTT, Б  пакети MQTT
+------------------------------------------------------------------------------
+    4     0.000 пристрій         95       27  CONNECT
+    6     0.000 брокер           70        2  CONNACK
+    8     0.002 пристрій        236      167  PUBLISH id=1
+    9     0.002 брокер           70        2  PUBREC id=1
+   10     0.002 пристрій         70        2  PUBREL id=1
+   11     0.002 брокер           70        2  PUBCOMP id=1
+   13     1.502 пристрій        236      167  PUBLISH id=2
+   14     1.502 брокер           70        2  PUBREC id=2
+   16     1.503 пристрій         70        2  PUBREL id=2
+   17     1.503 брокер           70        2  PUBCOMP id=2
+   19     3.003 пристрій        235      166  PUBLISH id=3
+   20     3.003 брокер           70        2  PUBREC id=3
+   22     3.003 пристрій         70        2  PUBREL id=3
+   23     3.004 брокер           70        2  PUBCOMP id=3
+   25     4.504 пристрій        236      167  PUBLISH id=4
+   26     4.504 брокер           70        2  PUBREC id=4
+   28     4.505 пристрій         70        2  PUBREL id=4
+   29     4.505 брокер           70        2  PUBCOMP id=4
+   31     5.507 пристрій         68        0  PINGREQ
+   37    11.508 пристрій        745      667  PUBLISH id=5; PUBLISH id=6; PUBLISH id=7; PUBLISH id=8
+   53    28.518 пристрій         95       27  CONNECT
+   55    28.518 брокер           70        2  CONNACK
+   57    28.518 пристрій        236      167  PUBLISH id=5
+   58    28.518 брокер           70        2  PUBREC id=5
+   59    28.518 пристрій        406      334  PUBLISH id=6; PUBLISH id=7
+   60    28.518 брокер           70        2  PUBREC id=6
+   61    28.518 пристрій        405      333  PUBLISH id=8; PUBLISH id=9
+   62    28.518 брокер           70        2  PUBREC id=7
+   63    28.518 пристрій        579      504  PUBLISH id=10; PUBLISH id=11; PUBLISH id=12
+   64    28.519 брокер           70        2  PUBREC id=8
+   65    28.519 пристрій        749      671  PUBLISH id=13; PUBLISH id=14; PUBLISH id=15; PUBLISH id=16
+   66    28.519 брокер           70        2  PUBREC id=9
+   67    28.519 пристрій        237      168  PUBLISH id=17
+   68    28.519 брокер           70        2  PUBREC id=10
+   69    28.519 пристрій        578      503  PUBLISH id=18; PUBLISH id=19; PUBLISH id=20
+   70    28.519 брокер           70        2  PUBREC id=11
+   71    28.519 пристрій         70        2  PUBREL id=5
+   72    28.519 брокер          102       18  PUBREC id=12; PUBREC id=13; PUBREC id=14; PUBREC id=15; PUBREC id=16; PUBREC id=17; PUBREC id=18; PUBREC id=19; PUBREC id=20
+   73    28.519 пристрій         70        2  PUBREL id=6
+   74    28.519 брокер           70        2  PUBCOMP id=5
+   75    28.519 пристрій         86       10  PUBREL id=7; PUBREL id=8; PUBREL id=9; PUBREL id=10; PUBREL id=11
+   76    28.519 брокер           70        2  PUBCOMP id=6
+   77    28.520 пристрій         70        2  PUBREL id=12
+   78    28.520 брокер           86       10  PUBCOMP id=7; PUBCOMP id=8; PUBCOMP id=9; PUBCOMP id=10; PUBCOMP id=11
+   79    28.520 пристрій         70        2  PUBREL id=13
+   80    28.520 брокер           70        2  PUBCOMP id=12
+   81    28.520 пристрій         94       14  PUBREL id=14; PUBREL id=15; PUBREL id=16; PUBREL id=17; PUBREL id=18; PUBREL id=19; PUBREL id=20
+   82    28.520 брокер           70        2  PUBCOMP id=13
+   84    28.561 брокер           94       14  PUBCOMP id=14; PUBCOMP id=15; PUBCOMP id=16; PUBCOMP id=17; PUBCOMP id=18; PUBCOMP id=19; PUBCOMP id=20
+   88    30.564 пристрій         68        0  DISCONNECT

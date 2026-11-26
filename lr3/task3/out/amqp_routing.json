@@ -1,0 +1,224 @@
+{
+  "bindings": [
+    {
+      "exchange": "meter.direct",
+      "type": "direct",
+      "queue": "q.direct.meter001",
+      "routing_key": "meter001"
+    },
+    {
+      "exchange": "meter.direct",
+      "type": "direct",
+      "queue": "q.direct.meter002",
+      "routing_key": "meter002"
+    },
+    {
+      "exchange": "meter.direct",
+      "type": "direct",
+      "queue": "q.direct.meter003",
+      "routing_key": "meter003"
+    },
+    {
+      "exchange": "meter.topic",
+      "type": "topic",
+      "queue": "q.topic.l1",
+      "routing_key": "meter.*.L1.*"
+    },
+    {
+      "exchange": "meter.topic",
+      "type": "topic",
+      "queue": "q.topic.all",
+      "routing_key": "meter.#"
+    },
+    {
+      "exchange": "meter.topic",
+      "type": "topic",
+      "queue": "q.topic.alerts",
+      "routing_key": "meter.*.*.alert"
+    },
+    {
+      "exchange": "meter.fanout",
+      "type": "fanout",
+      "queue": "q.fanout.influx",
+      "routing_key": ""
+    },
+    {
+      "exchange": "meter.fanout",
+      "type": "fanout",
+      "queue": "q.fanout.archive",
+      "routing_key": ""
+    },
+    {
+      "exchange": "meter.fanout",
+      "type": "fanout",
+      "queue": "q.fanout.billing",
+      "routing_key": ""
+    }
+  ],
+  "publishes": [
+    {
+      "seq": 1,
+      "exchange": "meter.direct",
+      "type": "direct",
+      "routing_key": "meter001",
+      "note": "адресно на лічильник meter001",
+      "payload_bytes": 152,
+      "queues": [
+        "q.direct.meter001"
+      ],
+      "n_queues": 1
+    },
+    {
+      "seq": 2,
+      "exchange": "meter.direct",
+      "type": "direct",
+      "routing_key": "meter002",
+      "note": "адресно на лічильник meter002",
+      "payload_bytes": 152,
+      "queues": [
+        "q.direct.meter002"
+      ],
+      "n_queues": 1
+    },
+    {
+      "seq": 3,
+      "exchange": "meter.direct",
+      "type": "direct",
+      "routing_key": "meter003",
+      "note": "адресно на лічильник meter003",
+      "payload_bytes": 152,
+      "queues": [
+        "q.direct.meter003"
+      ],
+      "n_queues": 1
+    },
+    {
+      "seq": 4,
+      "exchange": "meter.direct",
+      "type": "direct",
+      "routing_key": "meter004",
+      "note": "лічильника немає в прив'язках",
+      "payload_bytes": 152,
+      "queues": [],
+      "n_queues": 0
+    },
+    {
+      "seq": 5,
+      "exchange": "meter.topic",
+      "type": "topic",
+      "routing_key": "meter.meter001.L1.voltage",
+      "note": "напруга фази L1",
+      "payload_bytes": 152,
+      "queues": [
+        "q.topic.l1",
+        "q.topic.all"
+      ],
+      "n_queues": 2
+    },
+    {
+      "seq": 6,
+      "exchange": "meter.topic",
+      "type": "topic",
+      "routing_key": "meter.meter001.L2.voltage",
+      "note": "напруга фази L2",
+      "payload_bytes": 152,
+      "queues": [
+        "q.topic.all"
+      ],
+      "n_queues": 1
+    },
+    {
+      "seq": 7,
+      "exchange": "meter.topic",
+      "type": "topic",
+      "routing_key": "meter.meter001.L1.alert",
+      "note": "алерт по фазі L1",
+      "payload_bytes": 152,
+      "queues": [
+        "q.topic.l1",
+        "q.topic.all",
+        "q.topic.alerts"
+      ],
+      "n_queues": 3
+    },
+    {
+      "seq": 8,
+      "exchange": "meter.topic",
+      "type": "topic",
+      "routing_key": "meter.meter002.L3.alert",
+      "note": "алерт по фазі L3",
+      "payload_bytes": 152,
+      "queues": [
+        "q.topic.all",
+        "q.topic.alerts"
+      ],
+      "n_queues": 2
+    },
+    {
+      "seq": 9,
+      "exchange": "meter.topic",
+      "type": "topic",
+      "routing_key": "meter.meter003.L1.current",
+      "note": "струм фази L1",
+      "payload_bytes": 152,
+      "queues": [
+        "q.topic.l1",
+        "q.topic.all"
+      ],
+      "n_queues": 2
+    },
+    {
+      "seq": 10,
+      "exchange": "meter.topic",
+      "type": "topic",
+      "routing_key": "meter.meter001",
+      "note": "короткий ключ, лише два рівні",
+      "payload_bytes": 153,
+      "queues": [
+        "q.topic.all"
+      ],
+      "n_queues": 1
+    },
+    {
+      "seq": 11,
+      "exchange": "meter.fanout",
+      "type": "fanout",
+      "routing_key": "meter001",
+      "note": "fanout ключ ігнорує",
+      "payload_bytes": 153,
+      "queues": [
+        "q.fanout.influx",
+        "q.fanout.archive",
+        "q.fanout.billing"
+      ],
+      "n_queues": 3
+    },
+    {
+      "seq": 12,
+      "exchange": "meter.fanout",
+      "type": "fanout",
+      "routing_key": "будь.що",
+      "note": "fanout ключ ігнорує",
+      "payload_bytes": 153,
+      "queues": [
+        "q.fanout.influx",
+        "q.fanout.archive",
+        "q.fanout.billing"
+      ],
+      "n_queues": 3
+    }
+  ],
+  "queue_depths": {
+    "q.direct.meter001": 1,
+    "q.direct.meter002": 1,
+    "q.direct.meter003": 1,
+    "q.topic.l1": 3,
+    "q.topic.all": 6,
+    "q.topic.alerts": 2,
+    "q.fanout.influx": 2,
+    "q.fanout.archive": 2,
+    "q.fanout.billing": 2
+  },
+  "rabbitmq_version": "3.13.7",
+  "management_version": "3.13.7"
+}

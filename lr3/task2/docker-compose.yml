@@ -1,0 +1,43 @@
+# ПР-3, Завдання 2. Стенд для порівняння рівнів QoS у MQTT.
+# Втрати вносяться tc netem на вихідному інтерфейсі контейнера publisher
+# (напрямок пристрій -> шлюз, саме він деградує у лічильника на межі покриття).
+# Захоплення трафіку йде tcpdump усередині того самого контейнера.
+name: lr3-task2
+
+services:
+  broker:
+    image: eclipse-mosquitto:2
+    container_name: lr3-mosq
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+    ports:
+      # порт на хост потрібен для mqtt_routing.py із Завдання 3
+      # і для ручних скріншотів у MQTT Explorer
+      - "1883:1883"
+    networks: [lr3net2]
+
+  publisher:
+    image: lr3-tools:1
+    container_name: lr3-pub
+    command: sleep infinity
+    cap_add: [NET_ADMIN, NET_RAW]
+    volumes:
+      - ./:/work:ro
+      - ./out:/out
+    networks: [lr3net2]
+    depends_on: [broker]
+
+  subscriber:
+    image: lr3-tools:1
+    container_name: lr3-sub
+    command: sleep infinity
+    cap_add: [NET_RAW]
+    volumes:
+      - ./:/work:ro
+      - ./out:/out
+    networks: [lr3net2]
+    depends_on: [broker]
+
+networks:
+  lr3net2:
+    driver: bridge

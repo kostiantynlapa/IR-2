@@ -1,0 +1,5 @@
+frame.number	frame.time_relative	ip.src	ip.dst	frame.len	tcp.flags.str	tcp.len	udp.length	_ws.col.info
+1	0.000000000	172.20.0.5	172.20.0.4	1107			1073	CON, MID:44516, PUT, TKN:05 c3, Block #0, /iot/electricity/meter001
+2	0.001021000	172.20.0.4	172.20.0.5	51			17	ACK, MID:44516, 2.31 Continue, TKN:05 c3, Block #0, /iot/electricity/meter001
+3	0.001820000	172.20.0.5	172.20.0.4	374			340	CON, MID:44517, PUT, JSON (application/json), TKN:05 c4, End of Block #1, /iot/electricity/meter001
+4	0.002707000	172.20.0.4	172.20.0.5	51			17	ACK, MID:44517, 2.04 Changed, TKN:05 c4, Block #1, /iot/electricity/meter001

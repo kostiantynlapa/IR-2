@@ -1,0 +1,6 @@
+frame.number	frame.time_relative	ip.src	ip.dst	frame.len	tcp.flags.str	tcp.len	udp.length	_ws.col.info
+1	0.000000000	172.20.0.5	134.102.218.18	62			28	CON, MID:46030, GET, TKN:ff 1d, coap://coap.me/hello
+2	2.551168000	172.20.0.5	134.102.218.18	62			28	CON, MID:46030, GET, TKN:ff 1d, coap://coap.me/hello [Retransmission]
+3	7.652872000	172.20.0.5	134.102.218.18	62			28	CON, MID:46030, GET, TKN:ff 1d, coap://coap.me/hello [Retransmission]
+4	17.855610000	172.20.0.5	134.102.218.18	62			28	CON, MID:46030, GET, TKN:ff 1d, coap://coap.me/hello [Retransmission]
+5	38.257973000	172.20.0.5	134.102.218.18	62			28	CON, MID:46030, GET, TKN:ff 1d, coap://coap.me/hello [Retransmission]
